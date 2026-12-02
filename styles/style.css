@@ -62,7 +62,13 @@ border-top-right-radius: 20px;
 /* MAIN */
 main{
   /* padding: 190px; */
+  .quote_card{
+    background-color: var(--background-green-darkmode);
+    border-radius: 20px;
+    
+    /* display: grid; */
 
+  }
 }
 
 /* FOOTER */
