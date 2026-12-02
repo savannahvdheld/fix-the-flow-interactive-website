@@ -1,41 +1,63 @@
 /* CSS */
-body{
-    background-color: var(--site-background-darkmode);
-}
 
 /* HEADER */
 header{
 top:0;
 position:sticky;
 z-index: 10;
-background-color:var( --d900-bleached-silk); 
 border-top-left-radius: 20px;
 border-top-right-radius: 20px;
 }
 
-/* HEADER STYLING */
+/* NAV STYLING */
 .nav {
+  background-color:var( --d600-bleached-silk); 
   display: grid;
   justify-items: center;
   position: sticky;
-  grid-template-columns: 1fr 4fr 1fr;
+  grid-template-columns: 1fr 1fr 1fr 4fr 1fr 1fr 1fr;
+  grid-template-rows:1fr 1fr;
   padding: 5px;
 
-  h2{
-    grid-column: -3/-2;
-    
+  h1{
+    grid-column: 4;
+     background-color: var(--site-background-darkmode);
   }
-}
-.Logo_Pediaconnect {
+
+  .Logo_Pediaconnect {
   width: 50px;
   justify-content: center;
   justify-items: center;
   margin-top: 10px;
 }
 
-.Logo_Pediaconnect {
-  width: 50px;
-  justify-content: center;
+.HamburgerMenu {
+  width: 20px;
+  /* background-color: transparent; */
+  /* color:var( --base-bleached-silk); */
+  grid-column:7;
   justify-items: center;
-  margin-top: 10px;
+  /* margin-top: 29px; */
+  border:none;
+  }
+
+  /* BUTTONS STYLING  */
+   .list_toggle{
+  grid-column: 5;
+  }
+  .card_toggle{
+    grid-column:6;
+  }
+  .filter_toggle{
+    grid-column: 7;
+  }
 }
+/* MAIN */
+main{
+  padding: 190px;
+}
+
+/* FOOTER */
+  footer{
+    background-color: var(--footer-background-darkmode);
+  }
