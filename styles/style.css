@@ -44,20 +44,33 @@ border-top-right-radius: 20px;
   /* BUTTONS STYLING  */
    .list_toggle{
   grid-column: 5;
+  background-color: transparent;
+  border: none;
   }
   .card_toggle{
     grid-column:6;
+    background-color: transparent;
+    border: none;
   }
   .filter_toggle{
     grid-column: 7;
+    background-color: transparent;
+    border: none;
   }
 }
+
 /* MAIN */
 main{
-  padding: 190px;
+  /* padding: 190px; */
+
 }
 
 /* FOOTER */
   footer{
     background-color: var(--footer-background-darkmode);
+    border-radius: 5px;
+
+    button{
+      align-items: center;
+    }
   }
