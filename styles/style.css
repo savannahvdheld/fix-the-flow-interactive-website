@@ -62,13 +62,33 @@ border-top-right-radius: 20px;
 /* MAIN */
 main{
   /* padding: 190px; */
-  .quote_card{
-    background-color: var(--background-green-darkmode);
-    border-radius: 20px;
-    
-    /* display: grid; */
+.matchingcard {
+    background: var(--background-green-darkmode);
+    height: 40em;
+    width: 35em;
 
-  }
+    transition:all .7s;
+
+    .back {  
+    transform: rotateY(180deg);
+    display: none;
+    }
+
+    .show {
+        display: block;
+    }
+
+    .hide {
+        display: none;
+    }
+}
+
+.flip__card {
+    transform: rotateY(180deg);
+}
+.change_bg {
+    background: var(--background--light);
+}
 }
 
 /* FOOTER */
