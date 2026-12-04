@@ -61,7 +61,7 @@ border-top-right-radius: 20px;
 }
 
 /* MAIN */
-main{
+/* main{
   /* padding: 190px; */
 .matchingcard {
     background: var(--background-green-darkmode);
@@ -88,9 +88,9 @@ main{
     transform: rotateY(180deg);
 }
 .change_bg {
-    background: var(--background--light);
+    background: var(--background-green-darkmode);
 }
-}
+
 
 /* FOOTER */
   footer{

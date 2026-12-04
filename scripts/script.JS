@@ -1,3 +1,4 @@
+console.log('blabla')
 const card = document.querySelector(".matchingcard");
 const frontside = document.querySelector(".front");
 const backside = document.querySelector(".back");
