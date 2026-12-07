@@ -1,24 +1,34 @@
 console.log('blabla')
-const card = document.querySelector(".matchingcard");
-const frontside = document.querySelector(".front");
-const backside = document.querySelector(".back");
-const togglefront = document.querySelector(".togglefront");
-const toggleback= document.querySelector(".toggleback")
 
-togglefront.addEventListener('click', (e) =>
-{
-    card.classList.toggle('flip__card')
-    card.classList.toggle('change_bg')
+// const - variabelen
+// card, front, frontside, backside, togglefront, toggleback - variabelen namen
+// 
+// const card = document.querySelector(".matchingcard");
+// const frontside = document.querySelector(".front");
+// const backside = document.querySelector(".back");
+// const togglefront = document.querySelector(".togglefront");
+// const toggleback= document.querySelector(".toggleback")
 
-    frontside.classList.toggle('hide')
-    backside.classList.toggle('show')
-})
+// togglefront.addEventListener('click', (e) =>
+// {
+//     card.classList.toggle('flip__card')
+//     card.classList.toggle('change_bg')
 
-toggleback.addEventListener('click', (e) =>
-{
-    card.classList.toggle('flip__card')
-    card.classList.toggle('change_bg')
+//     frontside.classList.toggle('hide')
+//     backside.classList.toggle('show')
+// })
 
-    frontside.classList.toggle('hide')
-    backside.classList.toggle('show')
-})
+// toggleback.addEventListener('click', (e) =>
+// {
+//     card.classList.toggle('flip__card')
+//     card.classList.toggle('change_bg')
+
+//     frontside.classList.toggle('hide')
+//     backside.classList.toggle('show')
+// })
+
+
+@keyframes --flipcard_animation {
+
+}
+
