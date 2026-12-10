@@ -3,9 +3,9 @@
 /* HEADER */
 header{
 top:0;
-background-color: var(--site-background-darkmode);
 position:sticky;
 z-index: 10;
+background-color: var(--site-background-darkmode);
 border-top-left-radius: 20px;
 border-top-right-radius: 20px;
 }
@@ -13,9 +13,9 @@ border-top-right-radius: 20px;
 /* NAV STYLING */
 .nav {
   background-color:var( --d600-bleached-silk); 
+  position:sticky;
   display: grid;
   justify-items: center;
-  position: sticky;
   grid-template-columns: 1fr 1fr 1fr 4fr 1fr 1fr 1fr;
   grid-template-rows:1fr 1fr;
   padding: 5px;
@@ -63,41 +63,59 @@ border-top-right-radius: 20px;
 /* MAIN */
 /* main{
   /* padding: 190px; */
+
+  /* STYLING CARD ALGEMEEN*/
 .matchingcard {
-    background: var(--background-green-darkmode);
-    height: 40em;
-    width: 35em;
-
-    transition:all .7s;
-
-    .back {  
-    transform: rotateY(180deg);
-    display: none;
-    }
-
-    .show {
-        display: block;
-    }
-
-    .hide {
-        display: none;
-    }
+  width: 320px;
+  height: 420px;
+  cursor: pointer;
+  justify-self: center;
+  position: relative;
+  perspective: 1000px;
 }
 
-.flip__card {
-    transform: rotateY(180deg);
+.front,
+.back {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  transition: transform 0.6s;
 }
-.change_bg {
-    background: var(--background-green-darkmode);
+/* STYLING CARD VOORKANT*/
+.front {
+  background-color: var(--background-green-light-darkmode);
+  padding: 1em;
+  display: grid;
+
+  .switch_front{
+   
+  }
 }
+/* STYLING CARD ACHTERKANT*/
+.back {
+  background-color: var(--background-green-light-darkmode);
+  padding: 1em;
+  transform: rotateY(180deg);
+}
+
+.is-geflipt .front {
+  transform: rotateY(180deg);
+}
+
+.is-geflipt .back {
+  transform: rotateY(0deg);
+}
+
 
 
 /* FOOTER */
-  footer{
+  /* footer{
     background-color: var(--footer-background-darkmode);
     border-radius: 5px;
+    position:sticky;
+    bottom: 0;
 
     button{
       align-items: center;
     }
-  }
+  } */
