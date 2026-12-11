@@ -68,27 +68,35 @@ border-top-right-radius: 20px;
 .matchingcard {
   width: 320px;
   height: 420px;
-  cursor: pointer;
   justify-self: center;
   position: relative;
-  perspective: 1000px;
 }
 
 .front,
 .back {
-  position: absolute;
-  inset: 0;
+  position: absolute;  /* dit zorgt ervoor dat het op dezelfde plek blijft staan */
   backface-visibility: hidden;
-  transition: transform 0.6s;
+  transition: 0.6s;
 }
 /* STYLING CARD VOORKANT*/
 .front {
   background-color: var(--background-green-light-darkmode);
   padding: 1em;
-  display: grid;
 
-  .switch_front{
-   
+.functions{
+
+  }
+.card_nav{
+display: grid;
+grid-template-columns: 1fr 1fr 1fr;
+
+.matchingtool{
+grid-column: 2;
+}
+  }
+
+  button{
+    cursor: pointer;
   }
 }
 /* STYLING CARD ACHTERKANT*/
