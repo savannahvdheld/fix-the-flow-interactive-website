@@ -3,9 +3,9 @@ console.log('blabla')
 // stap 1: querySelector en naam geven en event selecteren
 let flipCard = document.querySelector (".matchingcard")
 //stap 2: adEventListener - event koppelen
-flipCard.addEventListener("click", cardFlipped)
+flipCard.addEventListener("click", flipTheFlipCard)
 //stap 3: (callback function) classList (.toggle(), add(), etc.) - feedback (alert/console.log)
-function cardFlipped(){
+function flipTheFlipCard(){
 flipCard.classList.toggle("is-geflipt")
 }
 
