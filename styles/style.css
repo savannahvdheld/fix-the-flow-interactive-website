@@ -82,6 +82,7 @@ border-top-right-radius: 20px;
 .front {
   background-color: var(--background-green-light-darkmode);
   padding: 1em;
+  border-radius: 8px;
 
 /* .functions{
 
@@ -89,9 +90,12 @@ border-top-right-radius: 20px;
 .card_nav{
 display: grid;
 grid-template-columns: 1fr 1fr 1fr;
+grid-template-rows: 7fr 1fr;
+
 
 .matchingtool{
 grid-column: 2;
+
 }
   }
 
@@ -99,13 +103,19 @@ grid-column: 2;
     cursor: pointer;
   }
 }
+
 /* STYLING CARD ACHTERKANT*/
 .back {
-  background-color: var(--background-green-light-darkmode);
+  background-color: var(--site-background);
+  color: var(--text-default-bomba);
+  
   padding: 1em;
+  
+  border-radius: 8px;
   transform: rotateY(180deg);
 }
 
+/* ANIMATIE KAARTJE*/
 .is-geflipt .front {
   transform: rotateY(180deg);
 }
