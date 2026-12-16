@@ -4,18 +4,33 @@ Ontwerp en maak een interactieve website voor een opdrachtgever.
 
 De instructie vind je in: [WIKI](https://github.com/fdnd-task/fix-the-flow-interactive-website/wiki)
 
-# Titel
+# Matching cards tool
 <!-- Geef je project een titel en schrijf in één zin wat het is -->
-
+Dit project gaat over de matchingtool van Pediaconnect.
 ## Beschrijving
 <!-- In de Beschrijving staat hoe je project er uit ziet, hoe het werkt en wat je er mee kan. -->
 <!-- Voeg een mooie poster visual toe 📸 -->
 <!-- Voeg een link toe naar Github Pages 🌐-->
+Pediaconnect is bedoeld als een soort sociale media voor kinderartsen van diverse ziekenhuizen.
+
+De website van Pediaconnect heeft matchingcards op de "Colleagues" pagina, hier kunnen artsen connecties maken met andere artsen die op hun feed komen te staan.
+De artsen die dan deze cards op hun feed krijgen, hebben de keuze om een connectie te maken door het sturen van een "connection request"
+
+**Flipcard animation**
+<br>
+https://youtu.be/dERYITHWQCo
+<br>
+Deze animatie is gemaakt in CSS en Javascript.
 
 ## Kenmerken
 <!-- Bij Kenmerken staat welke technieken zijn gebruikt en hoe. Wat is de HTML structuur? Wat zijn de belangrijkste dingen in CSS? Wat is er met JS gedaan en hoe? -->
+Voor dit project heb ik HTML, CSS en Javascript gebruikt.
+Voor deze animatie heb ik CSS en Javascript gebruikt. Alle code voor de animatie zelf staat in CSS, en de click event wordt getriggered door de code in Javascript code.
 
 ## Bronnen
+https://github.com/toonicwesley/look-and-feel-styleguide - Gezamelijke stijlguide die gebruikt is in dit project
+
+https://dev.to/shubhamtiwari909/flipping-card-with-css-and-javascript-2182 
 
 ## Licentie
 
