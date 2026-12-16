@@ -43,22 +43,13 @@ Repo 3:
 Repo 4:
 
 **David**
-Repo 1:
-Repo 2:
-Repo 3:
-Repo 4:
+https://github.com/davidoo379/fix-the-flow-interactive-website
 
 **Wesley**
-Repo 1:
-Repo 2:
-Repo 3:
-Repo 4:
+https://github.com/toonicwesley/fix-the-flow-interactive-website
 
 **Xin**
-Repo 1:
-Repo 2:
-Repo 3:
-Repo 4:
+https://github.com/XinJuliette/fix-the-flow-interactive-website
 
 **Sam**
 Repo 1
@@ -67,10 +58,7 @@ Repo 3
 Repo 4
 
 **Chahed**
-Repo 1:
-Repo 2:
-Repo 3:
-Repo 4:
+https://github.com/Chahedddd/fix-the-flow-interactive-website
 
 ## Benodigdheden voor dit project
 https://github.com/toonicwesley/look-and-feel-styleguide - Gezamelijke stijlguide die gebruikt is in dit project
