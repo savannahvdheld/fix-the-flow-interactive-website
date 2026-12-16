@@ -32,21 +32,48 @@ Voor deze animatie heb ik CSS en Javascript gebruikt. Alle code voor de animatie
 ## Bronnen
 https://github.com/toonicwesley/look-and-feel-styleguide - Gezamelijke stijlguide die gebruikt is in dit project
 
-https://dev.to/shubhamtiwari909/flipping-card-with-css-and-javascript-2182 
+https://dev.to/shubhamtiwari909/flipping-card-with-css-and-javascript-2182 - voorbeeld flipkaartje die ik gebruikt heb
 
 ## Repo Team
 
-Rick
+**Rick**
+Repo 1:
+Repo 2:
+Repo 3:
+Repo 4:
 
-Sam
+**David**
+Repo 1:
+Repo 2:
+Repo 3:
+Repo 4:
 
-David
+**Wesley**
+Repo 1:
+Repo 2:
+Repo 3:
+Repo 4:
 
-Wesley
+**Xin**
+Repo 1:
+Repo 2:
+Repo 3:
+Repo 4:
 
-Xin
+**Sam**
+Repo 1
+Repo 2
+Repo 3
+Repo 4
 
-Chahed
+**Chahed**
+Repo 1:
+Repo 2:
+Repo 3:
+Repo 4:
+
+## Benodigdheden voor dit project
+https://github.com/toonicwesley/look-and-feel-styleguide - Gezamelijke stijlguide die gebruikt is in dit project
 
 ## Licentie
 
