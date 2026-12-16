@@ -12,6 +12,8 @@ De instructie vind je in: [WIKI](https://github.com/fdnd-task/fix-the-flow-inter
 <!-- Voeg een mooie poster visual toe 📸 -->
 <!-- Voeg een link toe naar Github Pages 🌐-->
 
+**Flipcard animation**
+https://youtu.be/dERYITHWQCo
 ## Kenmerken
 <!-- Bij Kenmerken staat welke technieken zijn gebruikt en hoe. Wat is de HTML structuur? Wat zijn de belangrijkste dingen in CSS? Wat is er met JS gedaan en hoe? -->
 
