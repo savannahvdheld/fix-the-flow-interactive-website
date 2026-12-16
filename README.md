@@ -37,10 +37,7 @@ https://dev.to/shubhamtiwari909/flipping-card-with-css-and-javascript-2182 - voo
 ## Repo Team
 
 **Rick**
-Repo 1:
-Repo 2:
-Repo 3:
-Repo 4:
+https://github.com/Rickd377/fix-the-flow-interactive-website
 
 **David**
 https://github.com/davidoo379/fix-the-flow-interactive-website
@@ -52,10 +49,7 @@ https://github.com/toonicwesley/fix-the-flow-interactive-website
 https://github.com/XinJuliette/fix-the-flow-interactive-website
 
 **Sam**
-Repo 1
-Repo 2
-Repo 3
-Repo 4
+https://github.com/SambalSamss/fix-the-flow-interactive-website
 
 **Chahed**
 https://github.com/Chahedddd/fix-the-flow-interactive-website
