@@ -7,6 +7,9 @@ De instructie vind je in: [WIKI](https://github.com/fdnd-task/fix-the-flow-inter
 # Matching cards tool Pediaconnect
 <!-- Geef je project een titel en schrijf in één zin wat het is -->
 Dit project gaat over de matchingtool van Pediaconnect.
+
+##Inhoudsopgave
+
 ## Beschrijving
 <!-- In de Beschrijving staat hoe je project er uit ziet, hoe het werkt en wat je er mee kan. -->
 <!-- Voeg een mooie poster visual toe 📸 -->
@@ -22,8 +25,14 @@ De artsen die dan deze cards op hun feed krijgen, hebben de keuze om een connect
 https://youtu.be/dERYITHWQCo
 <br>
 Deze animatie is gemaakt in CSS en Javascript.
-## Design Question
 
+## De opdrachtgever
+Onze opdrachtgever zijn twee kinderartsen van de Nvk, Mischa Koenen en Lotte van Liempt
+Omdat artsen jonger worden, hebben ze graag een platform waarbij de sociale drempel verlaagd wordt. Dat is waar Pediaconnect ingezet voor kan worden.
+
+## Design Question
+Hoe kunnen we 
+What does a netwerking platform for doctors in childcare, that connects doctors and shows them events and opportunities to work together need to realize that?
 ## Kenmerken
 <!-- Bij Kenmerken staat welke technieken zijn gebruikt en hoe. Wat is de HTML structuur? Wat zijn de belangrijkste dingen in CSS? Wat is er met JS gedaan en hoe? -->
 Voor dit project heb ik HTML, CSS en Javascript gebruikt.
@@ -34,25 +43,38 @@ https://github.com/toonicwesley/look-and-feel-styleguide - Gezamelijke stijlguid
 
 https://dev.to/shubhamtiwari909/flipping-card-with-css-and-javascript-2182 - voorbeeld flipkaartje die ik gebruikt heb
 
-## Repo Team
+## Repositories van het team
 
-**Rick**
+**Rick** <br>
 https://github.com/Rickd377/fix-the-flow-interactive-website
 
-**David**
+**David** <br>
 https://github.com/davidoo379/fix-the-flow-interactive-website
 
-**Wesley**
+**Wesley** <br>
 https://github.com/toonicwesley/fix-the-flow-interactive-website
 
-**Xin**
+**Xin** <br>
 https://github.com/XinJuliette/fix-the-flow-interactive-website
 
-**Sam**
+**Sam** <br>
 https://github.com/SambalSamss/fix-the-flow-interactive-website
 
-**Chahed**
+**Chahed**<br>
 https://github.com/Chahedddd/fix-the-flow-interactive-website
+
+**Savannah** <br>
+https://github.com/savannahvdheld/fix-the-flow-interactive-website
+
+
+## Contributors
+@savannahvdheld <br>
+@Rickd377 <br>
+@Davidoo379 <br>
+@ToonicWesley <br>
+@XinJuliette <br>
+@SambalSamss <br>
+@Chahedddd <br>
 
 ## Benodigdheden voor dit project
 https://github.com/toonicwesley/look-and-feel-styleguide - Gezamelijke stijlguide die gebruikt is in dit project
