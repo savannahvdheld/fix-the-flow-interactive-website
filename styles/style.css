@@ -42,6 +42,12 @@ border-top-right-radius: 20px;
   justify-items: center;
   /* margin-top: 29px; */
   border:none;
+  path{
+    fill: white;
+}
+  &:hover{
+    background-color: transparent;
+  }
   }
 
   /* BUTTONS STYLING  */
