@@ -29,8 +29,9 @@ Het ontwerp hiervan was al gemaakt door een oud CMD student, zij heeft dit desig
 De website van Pediaconnect heeft matchingcards op de "Colleagues" pagina, hier kunnen artsen connecties maken met andere artsen die op hun feed komen te staan.
 De artsen die dan deze cards op hun feed krijgen, hebben de keuze om een connectie te maken door het sturen van een "connection request"
 
-**Flipcard animation**
+**Flipcard animatie**
 <br>
+De flipacard animatie is te zien op de onderstaande video ⬇ <br>
 https://youtu.be/dERYITHWQCo
 <br>
 Dit is een voorbeeld van hoe het kaartje er uit is komen te zien.
