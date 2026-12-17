@@ -36,17 +36,24 @@ https://youtu.be/dERYITHWQCo
 Dit is een voorbeeld van hoe het kaartje er uit is komen te zien.
 Deze animatie is gemaakt in CSS en Javascript.
 
+Dit kaartje dient als een makkelijkere manier voor kinderartsen om connecties te leggen tussen elkaar. Ze kunnen van verschillende ziekenhuizen komen, of dezelfde.
+Wanneer de gebruiker klikt op het kaartje, draait deze zich om en dan zie je de andere kant van dit kaartje.
+Het kaartje waar ik voornamelijk mee bezig ben geweest is; een quote aan de voorkant en de informatie van de kinderarts op de achterkant.
+
 ## De opdrachtgever
 Onze opdrachtgever zijn twee kinderartsen van de Nvk, Mischa Koenen en Lotte van Liempt
 Omdat artsen jonger worden, hebben ze graag een platform waarbij de sociale drempel verlaagd wordt. Dat is waar Pediaconnect ingezet voor kan worden.
 
 ## Design vraag
-Hoe kunnen we van een figma bestand
+Hoe kunnen we dit project optimaliseren zodat kinderartsen gemakkelijke connecties kunnen maken, en dat de sociale drempel verlaagd wordt?
 
 ## Kenmerken
 <!-- Bij Kenmerken staat welke technieken zijn gebruikt en hoe. Wat is de HTML structuur? Wat zijn de belangrijkste dingen in CSS? Wat is er met JS gedaan en hoe? -->
 Voor dit project heb ik HTML, CSS en Javascript gebruikt.
 Voor deze animatie heb ik CSS en Javascript gebruikt. Alle code voor de animatie zelf staat in CSS, en de click event wordt getriggered door de code in Javascript code.
+
+**Figma ontwerp**
+https://www.figma.com/design/EJEXRWKJcgaRjUzIWEhgq9/OVERDRACHT-Pediaconnect--FINAL-version-NVK-kleuren-?node-id=3407-48541&t=ESQgIHB93kK5txmo-0
 
 ## Bronnen
 https://github.com/toonicwesley/look-and-feel-styleguide - Gezamelijke stijlguide die gebruikt is in dit project <br>
