@@ -18,7 +18,7 @@ flipCard.classList.toggle("is-geflipt")
 
 
 // stap 1: querySelector en naam geven en event selecteren
-let hamburgerMenu = document.querySelector ("..HamburgerMenu")
+let hamburgerMenu = document.querySelector (".HamburgerMenu")
 //stap 2: adEventListener - event koppelen
 hamburgerMenu.addEventListener("click", expandMenu)
 //stap 3: (callback function) classList (.toggle(), add(), etc.) - feedback (alert/console.log)
